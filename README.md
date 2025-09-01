@@ -1,0 +1,1 @@
+# gopay-callback.php
